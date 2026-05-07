@@ -45,9 +45,7 @@ Le firmware est séparé en plusieurs modules :
 
 ## Mise à jour du firmware
 
-Le firmware peut être mis à jour :
-- via USB ;
-- via OTA (optionnel).
+Le firmware de l'ESP peut être mis à jour via USB.
 
 ---
 
