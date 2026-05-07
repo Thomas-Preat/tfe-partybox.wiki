@@ -1,12 +1,6 @@
 # Système LED
 
-Le système LED est basé sur une matrice adressable contrôlée par l’ESP32.
-
-## Organisation
-
-- 12 colonnes
-- 6 lignes
-- chaque colonne représente une bande de fréquence
+Le système LED est entièrement contrôlé par l’ESP32.
 
 ---
 
@@ -14,33 +8,31 @@ Le système LED est basé sur une matrice adressable contrôlée par l’ESP32.
 
 Le signal audio est analysé via FFT.
 
-Chaque bande contrôle :
+Chaque bande de fréquence contrôle :
 
-- hauteur des LEDs
+- hauteur des colonnes LED
 - intensité lumineuse
 - couleur
 
 ---
 
+## Indépendance
+
+Les LEDs ne sont pas directement connectées à l’ampli.
+
+Elles fonctionnent comme un système visuel indépendant piloté par ESP32.
+
+---
+
 ## Modes
 
-- spectre audio (FFT)
+- spectre audio dynamique
 - couleur fixe
-- dégradé
-- animation dynamique
+- dégradés
+- animations
 
 ---
 
-## Traitement
+## Objectif
 
-Les données audio sont transformées en temps réel :
-
-Audio → FFT → Bandes → LEDs
-
----
-
-## Limites
-
-- résolution limitée
-- dépendance au timing audio
-- consommation électrique élevée à pleine luminosité
+Créer une visualisation temps réel du signal audio.
