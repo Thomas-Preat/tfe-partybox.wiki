@@ -1,50 +1,39 @@
-# Firmware ESP32
+# Firmware ESP32 + App
 
-Le firmware ESP32 constitue le cœur du système.
+Le système logiciel est réparti entre :
+
+- ESP32 (temps réel)
+- application Flutter (interface utilisateur)
 
 ---
 
-## Fonctions principales
+## Rôle de l’ESP32
 
 - réception Bluetooth A2DP
-- décodage audio PCM
-- transmission I2S
-- analyse FFT audio
+- traitement FFT
 - gestion LEDs
-- communication BLE
+- réception commandes BLE
+- contrôle DSP ampli
 
 ---
 
-## Architecture logicielle
+## Rôle de l’application
 
-### 1. Audio
-Callback Bluetooth → buffer PCM → I2S
-
-### 2. Analyse
-FFT en temps réel sur buffer audio
-
-### 3. LED
-conversion fréquence → affichage visuel
-
-### 4. Contrôle
-BLE → paramètres système
+- interface utilisateur
+- configuration système
+- envoi commandes BLE
+- sélection des modes
 
 ---
 
-## Temps réel
+## Communication
 
-Le système fonctionne sans blocage :
-
-- callbacks audio continus
-- FFT déclenchée automatiquement
-- LED mises à jour indépendamment
+Application ↔ BLE ↔ ESP32 ↔ I2S ↔ Amplificateur
 
 ---
 
-## Point critique
+## Contraintes
 
-La stabilité dépend fortement :
-
-- du Bluetooth A2DP
-- du timing FFT
-- de la charge CPU ESP32
+- synchronisation BLE / audio
+- gestion latence
+- stabilité connexion
