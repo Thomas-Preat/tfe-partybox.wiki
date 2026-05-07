@@ -31,9 +31,9 @@ Ce projet a pour objectif de concevoir une enceinte portable modulaire, réparab
 - Fichiers 3D
 - Documentation technique
 
-## Avertissements
+## ⚠️ Avertissements ⚠️
 
-Attention :
-- Ne jamais intervenir sur le système lorsqu'il est alimenté
-- Vérifier les polarités avant branchement
-- Manipuler les batteries lithium avec précaution
+**Attention :**
+**- Ne jamais intervenir sur le système lorsqu'il est alimenté**
+**- Vérifier les polarités avant branchement**
+**- Manipuler les batteries lithium avec précaution**
