@@ -1,22 +1,18 @@
 # Vue générale du système
 
-Le système PartyBox repose sur une architecture audio entièrement contrôlée par un ESP32.
+Le système PartyBox Open Source est une enceinte modulaire basée sur un ESP32, un amplificateur DSP et une application mobile.
 
 ---
 
 ## Architecture globale
 
-Téléphone
-→ Bluetooth A2DP
-→ ESP32
-→ I2S
-→ Amplificateur DSP (WONDOM JAB5)
-→ Haut-parleurs
-
-En parallèle :
-
-ESP32 → LEDs (visualisation audio)
-ESP32 → BLE (contrôle utilisateur)
+Téléphone (Flutter App)
+        ↓ BLE
+ESP32 (audio + contrôle + LEDs)
+        ↓ I2S
+WONDOM JAB5 (DSP + amplification)
+        ↓
+Haut-parleurs
 
 ---
 
@@ -25,23 +21,27 @@ ESP32 → BLE (contrôle utilisateur)
 ### ESP32
 - récepteur audio Bluetooth
 - traitement FFT
-- génération effets LED
-- interface de contrôle BLE
-- sortie audio I2S
+- gestion LED
+- communication BLE
+- contrôle système
 
-### Amplificateur WONDOM JAB5
+### Amplificateur DSP
 - amplification audio
-- DSP intégré ADAU1701
-- conversion signal numérique → analogique
-- gestion puissance haut-parleurs
+- traitement numérique du son
+- égalisation intégrée
+- conversion finale audio
+
+### Application mobile
+- interface utilisateur
+- contrôle en temps réel
+- configuration du système
 
 ---
 
-## Philosophie du système
+## Philosophie
 
-Le système est conçu comme :
+Le système est conçu autour de trois axes :
 
-- un cœur audio embarqué (ESP32)
-- un étage de puissance intelligent (ampli DSP)
-- un système visuel indépendant (LEDs)
-- un contrôle utilisateur distant (BLE)
+- modularité matérielle
+- contrôle logiciel flexible
+- réparabilité complète
