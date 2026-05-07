@@ -1,39 +1,33 @@
 # TFE PartyBox Open Source
 
-Bienvenue sur la documentation officielle du projet de Party Box Open Source axée sur la réparabilité.
+Bienvenue sur la documentation du projet PartyBox Open Source, une enceinte portable modulaire, réparable et documentée.
 
-Ce projet a pour objectif de concevoir une enceinte portable modulaire, réparable et entièrement documentée, utilisant des technologies open source.
+Ce projet vise à proposer une alternative aux enceintes commerciales fermées en mettant l’accent sur :
 
-## Objectifs du projet
+- la réparabilité
+- la modularité
+- l’utilisation de composants standards
+- la transparence du fonctionnement
 
-- Favoriser la réparabilité
-- Utiliser des composants standards
-- Permettre la maintenance et les modifications
-- Fournir une documentation complète
-- Créer une alternative aux systèmes propriétaires
+## Objectifs
 
-## Sections principales
+- Concevoir un système audio modulaire
+- Permettre la réparation facile de chaque bloc
+- Documenter entièrement le fonctionnement matériel et logiciel
+- Proposer une architecture évolutive
 
-- [Architecture](FR-Architecture)
-- [Assemblage](FR-Assembly)
-- [Diagnostic](FR-Diagnostics)
-- [Réparation](FR-Repair)
-- [Logiciel](FR-Software)
-- [Schémas](FR-Schematics)
-- [FAQ](FR-FAQ)
-- [Sécurité](FR-Safety)
+## Navigation
 
-## Dépôts et ressources
+- Vue globale : FR-System-Overview
+- Architecture audio : FR-Audio-Architecture
+- Prototype : FR-Prototype-Overview
+- Diagnostic : FR-Diagnostics
+- Réparation : FR-Repair
 
-- GitHub principal
-- Application Flutter
-- Schémas électroniques
-- Fichiers 3D
-- Documentation technique
+## Avertissement
 
-## ⚠️ Avertissements ⚠️
+Ce projet implique des composants électroniques et des batteries.
 
-**Attention :**
-- **Ne jamais intervenir sur le système lorsqu'il est alimenté**
-- **Vérifier les polarités avant branchement**
-- **Manipuler les batteries lithium avec précaution**
+- Toujours couper l’alimentation avant intervention
+- Ne pas court-circuiter une batterie
+- Vérifier les polarités avant branchement
