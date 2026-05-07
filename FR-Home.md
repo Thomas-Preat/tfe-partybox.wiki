@@ -34,6 +34,6 @@ Ce projet a pour objectif de concevoir une enceinte portable modulaire, réparab
 ## ⚠️ Avertissements ⚠️
 
 **Attention :**
-**- Ne jamais intervenir sur le système lorsqu'il est alimenté**
-**- Vérifier les polarités avant branchement**
-**- Manipuler les batteries lithium avec précaution**
+- **Ne jamais intervenir sur le système lorsqu'il est alimenté**
+- **Vérifier les polarités avant branchement**
+- **Manipuler les batteries lithium avec précaution**
