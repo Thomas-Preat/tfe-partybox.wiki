@@ -2,7 +2,8 @@
 
 Bienvenue sur la documentation officielle du projet.
 
-## Choix de la langue
+## 🌐 Language / Langue
 
-- [Documentation Française](FR-Home)
-- [English Documentation](en/Home)
+- [🇬🇧 English](en/Home)
+- [🇫🇷 Français](FR-Home)
+
