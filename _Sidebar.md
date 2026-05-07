@@ -1,4 +1,4 @@
-## Navigation
+# Navigation
 
 ## English
 - [Home](EN-Home)
