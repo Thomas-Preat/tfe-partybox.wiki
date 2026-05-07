@@ -1,48 +1,47 @@
 # Vue générale du système
 
-Le système PartyBox est basé sur une architecture modulaire centrée autour d’un microcontrôleur ESP32.
+Le système PartyBox repose sur une architecture audio entièrement contrôlée par un ESP32.
 
-Il est conçu pour séparer clairement les fonctions principales :
-
-- réception audio
-- traitement du signal
-- amplification
-- visualisation lumineuse
-- contrôle utilisateur
+---
 
 ## Architecture globale
 
-Le flux principal du système est le suivant :
-
-Source Bluetooth → ESP32 → I2S → Amplificateur → Haut-parleur
+Téléphone
+→ Bluetooth A2DP
+→ ESP32
+→ I2S
+→ Amplificateur DSP (WONDOM JAB5)
+→ Haut-parleurs
 
 En parallèle :
 
-Audio → FFT → Analyse fréquentielle → LEDs
+ESP32 → LEDs (visualisation audio)
+ESP32 → BLE (contrôle utilisateur)
 
-## Blocs fonctionnels
+---
 
-### Bloc audio
-- Réception Bluetooth A2DP
-- Décodage audio PCM
+## Rôles des composants
 
-### Bloc traitement
-- Analyse FFT en temps réel
-- Extraction des bandes de fréquences
+### ESP32
+- récepteur audio Bluetooth
+- traitement FFT
+- génération effets LED
+- interface de contrôle BLE
+- sortie audio I2S
 
-### Bloc sortie
-- I2S vers amplificateur
-- Contrôle matrice LED
+### Amplificateur WONDOM JAB5
+- amplification audio
+- DSP intégré ADAU1701
+- conversion signal numérique → analogique
+- gestion puissance haut-parleurs
 
-### Bloc contrôle
-- BLE pour configuration
-- Ajustement des paramètres en temps réel
+---
 
-## Philosophie
+## Philosophie du système
 
-Le système est conçu pour être :
+Le système est conçu comme :
 
-- modulaire
-- réparable
-- évolutif
-- indépendant des composants propriétaires
+- un cœur audio embarqué (ESP32)
+- un étage de puissance intelligent (ampli DSP)
+- un système visuel indépendant (LEDs)
+- un contrôle utilisateur distant (BLE)
