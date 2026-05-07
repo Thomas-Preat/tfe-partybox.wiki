@@ -1,41 +1,59 @@
 # Architecture audio
 
-Le système audio repose sur une chaîne numérique complète basée sur l’ESP32.
-
-## Chaîne audio
-
-Bluetooth A2DP → Décodage PCM → Buffer audio → I2S → Amplificateur → Haut-parleur
+Le système audio repose sur une architecture entièrement pilotée par l’ESP32.
 
 ---
 
-## Fonctionnement
+## Chaîne audio principale
 
-### 1. Réception Bluetooth
-L’ESP32 reçoit un flux audio compressé via A2DP.
-
-### 2. Décodage
-Le flux est converti en signal PCM 16 bits.
-
-### 3. Transmission I2S
-Le signal est envoyé via le bus I2S vers l’amplificateur.
-
-### 4. Amplification
-L’amplificateur transforme le signal en sortie haute puissance.
+Téléphone → Bluetooth A2DP → ESP32 → I2S → Amplificateur DSP → Haut-parleurs
 
 ---
 
-## Particularité du projet
+## Rôle de l’ESP32
 
-L’ESP32 reste actif en continu pour :
+L’ESP32 est responsable de :
 
-- éviter les coupures audio
-- maintenir le flux I2S actif
-- réduire les parasites lors des transitions
+- réception du flux audio Bluetooth (A2DP)
+- décodage du signal en PCM
+- traitement temps réel (FFT pour visualisation)
+- transmission audio via bus I2S
 
 ---
 
-## Contraintes
+## Sortie audio (I2S)
 
-- dépendance au Bluetooth
-- latence variable selon source
-- limitation de bande passante audio
+Le signal audio est envoyé via I2S vers l’amplificateur.
+
+Avantages :
+
+- faible latence
+- transmission numérique stable
+- réduction du bruit analogique
+
+---
+
+## Rôle de l’amplificateur (WONDOM JAB5)
+
+Le module amplificateur est utilisé comme :
+
+- convertisseur numérique → analogique
+- amplificateur de puissance
+- processeur audio DSP (optionnel)
+
+---
+
+## DSP intégré
+
+Le ADAU1701 permet :
+
+- égalisation audio
+- filtrage
+- ajustement tonal
+- amélioration du rendu sonore
+
+---
+
+## Conclusion
+
+L’ESP32 est le cœur audio du système, tandis que l’amplificateur agit comme étage de puissance et de traitement final du signal.
