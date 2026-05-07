@@ -1,4 +1,4 @@
-# Documentation
+## Navigation
 
 ## English
 - [Home](EN-Home)
