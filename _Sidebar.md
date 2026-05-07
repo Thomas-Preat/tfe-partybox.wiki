@@ -1,4 +1,3 @@
-Documentation
 ## Français
 - [Accueil](FR-Home)
 - [Architecture](FR-Architecture)
