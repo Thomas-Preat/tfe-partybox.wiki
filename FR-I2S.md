@@ -1,37 +1,33 @@
 # I2S
 
-Le bus I2S est utilisé pour transmettre le signal audio numérique entre l’ESP32 et l’amplificateur.
-
-## Rôle
-
-- transport du signal audio PCM
-- transmission stable et continue
-- faible latence
+Le bus I2S est utilisé pour transmettre le flux audio numérique entre l’ESP32 et l’amplificateur.
 
 ---
 
-## Connexion
+## Rôle
 
-ESP32 → I2S → Amplificateur
+- transmission audio PCM
+- faible latence
+- signal stable et continu
 
-Signaux utilisés :
+---
+
+## Chaîne I2S
+
+ESP32 → I2S → WONDOM JAB5 → haut-parleurs
+
+---
+
+## Configuration
+
 - BCLK
 - LRCLK
 - DATA
 
 ---
 
-## Avantages
+## Avantage
 
-- qualité audio stable
-- faible bruit
-- adapté au streaming audio
-
----
-
-## Particularité du projet
-
-Le flux I2S est maintenu actif en permanence afin d’éviter :
-
-- les pops audio
-- les coupures lors des pauses Bluetooth
+- meilleure qualité que sortie analogique directe
+- réduction du bruit
+- compatibilité avec DSP interne de l’ampli
