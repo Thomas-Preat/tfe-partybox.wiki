@@ -1,56 +1,52 @@
-# Assemblage du système
+# Assemblage général
 
-## Introduction
+Cette page décrit l’assemblage global du système PartyBox Open Source.
 
-Cette section explique comment assembler entièrement la Party Box Open Source.
+## Principe général
 
-## Outils nécessaires
+Le système est conçu en modules indépendants :
 
-- Tournevis cruciforme
-- Fer à souder
-- Multimètre
-- Pinces
-- Imprimante 3D (optionnel)
+- module audio (ESP32)
+- module amplification
+- module LED
+- alimentation
+- structure mécanique
 
-## Composants nécessaires
+---
 
-| Composant | Quantité |
-|---|---|
-| Raspberry Pi | 1 |
-| Raspberry Pi Pico | 1 |
-| Amplificateur | 1 |
-| Haut-parleurs | 2 |
-| LEDs | Selon configuration |
+## Étapes d’assemblage
 
-## Étapes principales
+### 1. Préparation du châssis
+- Vérifier les supports imprimés 3D
+- Prévoir les fixations des modules
+- Organiser les passages de câbles
 
-### 1. Préparation du boîtier
+### 2. Installation électronique
+- Fixer l’ESP32
+- Connecter l’amplificateur
+- Installer la matrice LED
+- Vérifier les masses communes
 
-- Vérifier les pièces imprimées
-- Vérifier les fixations
-- Installer les inserts
+### 3. Câblage audio
+- ESP32 → I2S → Amplificateur
+- Vérification des broches BCLK, LRCLK, DATA
 
-### 2. Installation des haut-parleurs
+### 4. Alimentation
+- Distribution 5V
+- Vérification stabilité tension
+- Ajout éventuel de condensateurs de filtrage
 
-- Positionner correctement
-- Fixer solidement
-- Vérifier l'étanchéité
+---
 
-### 3. Installation électronique
+## Vérifications finales
 
-- Installer le Raspberry Pi
-- Installer le Pico
-- Connecter le DAC
-- Installer l'amplificateur
+- Test Bluetooth audio
+- Test BLE contrôle
+- Test LEDs
+- Test volume
 
-### 4. Câblage
+---
 
-- Vérifier les polarités
-- Organiser les câbles
-- Sécuriser les connecteurs
+## Objectif
 
-### 5. Premier démarrage
-
-- Vérifier les tensions
-- Vérifier l'absence de court-circuit
-- Tester l'alimentation
+Obtenir un système fonctionnel, modulaire et facilement démontable.
