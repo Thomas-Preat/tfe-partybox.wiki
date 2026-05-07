@@ -4,5 +4,5 @@ Bienvenue sur la documentation officielle du projet.
 
 ## Choix de la langue
 
-- [Documentation Française](fr:Home)
+- [Documentation Française](FR Home)
 - [English Documentation](en/Home)
