@@ -1,57 +1,50 @@
-# Logiciel et firmware
+# Firmware ESP32
 
-## Présentation
-
-Le système repose principalement sur un ESP32 utilisant un firmware embarqué pour gérer :
-- le Bluetooth audio ;
-- les LEDs ;
-- les contrôles audio ;
-- les interactions utilisateur.
+Le firmware ESP32 constitue le cœur du système.
 
 ---
 
-## Technologies utilisées
+## Fonctions principales
 
-| Technologie | Utilisation |
-|---|---|
-| ESP-IDF / Arduino | Firmware ESP32 |
-| Bluetooth A2DP | Réception audio |
-| I2S | Transmission audio |
-| PWM | Contrôle amplificateur |
-| GitHub | Versioning |
-
----
-
-## Fonctionnalités logicielles
-
-- Réception Bluetooth
-- Contrôle LEDs
-- Gestion du volume
-- Gestion de la balance
-- Synchronisation lumineuse
+- réception Bluetooth A2DP
+- décodage audio PCM
+- transmission I2S
+- analyse FFT audio
+- gestion LEDs
+- communication BLE
 
 ---
 
-## Structure logicielle
+## Architecture logicielle
 
-Le firmware est séparé en plusieurs modules :
-- audio ;
-- LEDs ;
-- Bluetooth ;
-- contrôle utilisateur ;
-- diagnostic.
+### 1. Audio
+Callback Bluetooth → buffer PCM → I2S
+
+### 2. Analyse
+FFT en temps réel sur buffer audio
+
+### 3. LED
+conversion fréquence → affichage visuel
+
+### 4. Contrôle
+BLE → paramètres système
 
 ---
 
-## Mise à jour du firmware
+## Temps réel
 
-Le firmware de l'ESP peut être mis à jour via USB.
+Le système fonctionne sans blocage :
+
+- callbacks audio continus
+- FFT déclenchée automatiquement
+- LED mises à jour indépendamment
 
 ---
 
-## Logs et debug
+## Point critique
 
-Le système dispose :
-- d’une sortie série ;
-- de logs de debug ;
-- d’informations de diagnostic.
+La stabilité dépend fortement :
+
+- du Bluetooth A2DP
+- du timing FFT
+- de la charge CPU ESP32
