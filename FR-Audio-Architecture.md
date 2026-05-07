@@ -1,20 +1,41 @@
-1. Concept de modularité
+# Architecture audio
 
-Le projet est conçu autour d’une idée centrale :
+Le système audio repose sur une chaîne numérique complète basée sur l’ESP32.
 
-Chaque bloc fonctionnel doit pouvoir être remplacé sans modifier le reste du système.
+## Chaîne audio
 
-2. Découpage du système
+Bluetooth A2DP → Décodage PCM → Buffer audio → I2S → Amplificateur → Haut-parleur
 
-Le système est divisé en quatre modules principaux :
+---
 
-1. Module audio
+## Fonctionnement
 
-Responsable de la source sonore.
+### 1. Réception Bluetooth
+L’ESP32 reçoit un flux audio compressé via A2DP.
 
-Il peut être remplacé par :
+### 2. Décodage
+Le flux est converti en signal PCM 16 bits.
 
-ESP32 Bluetooth (solution actuelle)
-DAC externe
-module jack analogique
-autre récepteur Bluetooth
+### 3. Transmission I2S
+Le signal est envoyé via le bus I2S vers l’amplificateur.
+
+### 4. Amplification
+L’amplificateur transforme le signal en sortie haute puissance.
+
+---
+
+## Particularité du projet
+
+L’ESP32 reste actif en continu pour :
+
+- éviter les coupures audio
+- maintenir le flux I2S actif
+- réduire les parasites lors des transitions
+
+---
+
+## Contraintes
+
+- dépendance au Bluetooth
+- latence variable selon source
+- limitation de bande passante audio
