@@ -1,45 +1,39 @@
 # Bluetooth
 
-Le système utilise deux technologies Bluetooth distinctes.
+Le système utilise le Bluetooth comme interface principale de réception audio et de contrôle.
+
+---
 
 ## 1. Bluetooth audio (A2DP)
 
-Utilisé pour :
+L’ESP32 agit comme récepteur audio Bluetooth.
 
-- réception du son
-- streaming audio
+Fonctions :
 
-Fonctionnement :
-- connexion à un appareil source
 - réception du flux audio
-- décodage automatique PCM
+- décodage en PCM
+- transmission vers I2S
 
 ---
 
-## 2. Bluetooth Low Energy (BLE)
+## 2. Bluetooth de contrôle (BLE)
 
-Utilisé pour :
+Le BLE est utilisé pour :
 
-- contrôle du système
-- configuration en temps réel
-
-Paramètres modifiables :
-- couleur des LEDs
-- volume
-- modes d’affichage
-- gain audio
-- basses et aigus
+- contrôle du volume
+- gestion des modes LED
+- modification des paramètres audio
+- interaction utilisateur
 
 ---
 
-## Communication
+## Séparation des rôles
 
-Les données BLE sont envoyées sous forme de paquets binaires optimisés pour réduire la latence.
+- A2DP → audio uniquement
+- BLE → contrôle uniquement
 
 ---
 
-## Limites
+## Conclusion
 
-- portée limitée
-- interférences possibles
-- dépendance au protocole A2DP pour l’audio
+Le Bluetooth est séparé en deux canaux indépendants pour garantir stabilité et modularité.
