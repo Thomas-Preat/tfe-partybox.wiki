@@ -16,15 +16,7 @@ Ce projet vise à proposer une alternative aux enceintes commerciales fermées e
 - Documenter entièrement le fonctionnement matériel et logiciel
 - Proposer une architecture évolutive
 
-## Navigation
-
-- Vue globale : FR-System-Overview
-- Architecture audio : FR-Audio-Architecture
-- Prototype : FR-Prototype-Overview
-- Diagnostic : FR-Diagnostics
-- Réparation : FR-Repair
-
-## Avertissement
+## ⚠️ Avertissement ⚠️
 
 Ce projet implique des composants électroniques et des batteries.
 
