@@ -1,48 +1,64 @@
 # Présentation du prototype
 
-Le prototype représente une version fonctionnelle de la PartyBox Open Source basée sur un ESP32.
+## Aperçu
+
+Cette party box open source a été développée dans le cadre d'un travail de fin d'études avec pour objectif de proposer une enceinte portable, modulaire et réparable, dont l'ensemble du matériel et du logiciel est documenté.
+
+Le projet combine diffusion audio Bluetooth, effets lumineux réactifs à la musique et contrôle à distance via une application mobile, tout en privilégiant l'utilisation de composants standards facilement remplaçables.
 
 ---
 
-## Objectif
+## Fonctionnalités
 
-Valider :
+Le prototype permet actuellement :
 
-- la chaîne audio Bluetooth
-- la sortie I2S vers ampli
-- le contrôle LED en temps réel
-- la communication BLE
-
----
-
-## Architecture réelle
-
-ESP32 centralise :
-
-- Bluetooth A2DP
-- BLE contrôle
-- FFT audio
-- gestion LED
+- la lecture audio via Bluetooth A2DP ;
+- la connexion à une application mobile via Bluetooth Low Energy (BLE) ;
+- le contrôle des couleurs et animations lumineuses ;
+- la synchronisation des effets lumineux avec la musique ;
+- le réglage du volume ;
+- le réglage de l'égalisation audio (gain, basses et aigus) ;
+- l'utilisation d'une alimentation USB-C Power Delivery.
 
 ---
 
-## Particularités du prototype
+## Architecture générale
 
-- alimentation via amplificateur
-- matrice LED intégrée
-- traitement audio embarqué
-- contrôle mobile possible
+Le système repose sur plusieurs modules indépendants :
+
+| Composant | Fonction |
+|------------|------------|
+| ESP32 | Réception Bluetooth, contrôle général et gestion des LEDs |
+| WONDOM JAB5 | DSP et amplification audio |
+| LEDs WS2812B | Effets lumineux adressables |
+| Application Flutter | Contrôle utilisateur |
+| Module USB-C PD Trigger | Gestion de l'alimentation |
+
+L'ESP32 reçoit le flux audio Bluetooth depuis un smartphone puis transmet le signal numériquement au module audio via une liaison I2S.
+
+Parallèlement, le même flux audio est analysé afin de générer des animations lumineuses synchronisées avec la musique.
 
 ---
 
-## Limites
+## Philosophie du projet
 
-- prototype non optimisé énergétiquement
-- câblage temporaire
-- dépendance forte à l’ESP32
+Le projet a été conçu autour de plusieurs principes :
+
+- utilisation de technologies open source ;
+- réparabilité des différents modules ;
+- limitation des composants propriétaires ;
+- documentation publique ;
+- facilité de reproduction du prototype ;
+- modularité permettant le remplacement ou l'amélioration des composants.
+
+Cette approche permet à d'autres utilisateurs de reconstruire, modifier ou adapter le système selon leurs besoins.
 
 ---
 
-## Conclusion
+## État actuel
 
-Ce prototype valide la faisabilité du système modulaire audio + LED.
+Le prototype est entièrement fonctionnel et valide les principaux objectifs du projet.
+
+Les différentes fonctions audio, lumineuses et de contrôle peuvent fonctionner simultanément sur un seul ESP32 tout en conservant un comportement stable dans des conditions normales d'utilisation.
+
+L'ensemble du code source, de la documentation et des informations de maintenance est disponible dans ce dépôt.
