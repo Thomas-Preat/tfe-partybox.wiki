@@ -8,3 +8,7 @@ Le schéma si dessus représente l'assemblage réalisé pour le prototype. chaqu
 * Jaune : Contrôle potentiomètres PWM
 * Vert : Contrôle LEDs
 * Orange : Bouton redémarrage Bluetooth
+
+Les 3 résistances sont des 1000 Ohms.
+
+Les 3 condensateurs sont des 1µF.
