@@ -1,6 +1,6 @@
 # Présentation du prototype
 
-<img alt="image" src="https://github.com/user-attachments/assets/6ff3fd37-d510-42df-bbf6-7e246341a42c" />
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/6ff3fd37-d510-42df-bbf6-7e246341a42c" />
 
 ## Aperçu
 
