@@ -12,3 +12,5 @@ Le schéma si dessus représente l'assemblage réalisé pour le prototype. chaqu
 Les 3 résistances sont des 1000 Ohms.
 
 Les 3 condensateurs sont des 1µF.
+
+<img width="1037" height="743" alt="image" src="https://github.com/user-attachments/assets/46e71a70-7c9d-4aaa-af1a-34b9be56a727" />
