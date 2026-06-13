@@ -6,10 +6,7 @@ Le système LED est entièrement contrôlé par l’ESP32.
 
 ## Fonctionnement
 
-Le signal audio est analysé via STFT (Short-Time Fourier Transform), méthode consis-
-tant à découper le signal audio en fenêtres temporelles successives afin d’en extraire
-l’évolution fréquentielle dans le temps, permettant ainsi de générer des effets lumineux
-réactifs en temps réel.
+Le signal audio est analysé via STFT (Short-Time Fourier Transform), méthode consistant à découper le signal audio en fenêtres temporelles successives afin d’en extraire l’évolution fréquentielle dans le temps, permettant ainsi de générer des effets lumineux réactifs en temps réel.
 
 Chaque bande de fréquence contrôle :
 
