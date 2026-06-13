@@ -1,0 +1,10 @@
+<img width="2197" height="1197" alt="image" src="https://github.com/user-attachments/assets/850c60e6-4e9b-4733-a523-6a339af4d565" />
+
+Le schéma si dessus représente l'assemblage réalisé pour le prototype. chaque couleur de câble correspond à un élément du projet :
+
+* Rouge : VCC
+* Noir : GND
+* Bleu : Flux I2S
+* Jaune : Contrôle potentiomètres PWM
+* Vert : Contrôle LEDs
+* Orange : Bouton redémarrage Bluetooth
