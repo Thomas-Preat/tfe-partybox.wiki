@@ -1,5 +1,7 @@
 # Présentation du prototype
 
+<img alt="image" src="https://github.com/user-attachments/assets/6ff3fd37-d510-42df-bbf6-7e246341a42c" />
+
 ## Aperçu
 
 Cette party box open source a été développée dans le cadre d'un travail de fin d'études avec pour objectif de proposer une enceinte portable, modulaire et réparable, dont l'ensemble du matériel et du logiciel est documenté.
