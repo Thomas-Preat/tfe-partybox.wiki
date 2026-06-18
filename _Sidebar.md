@@ -20,9 +20,6 @@
 - [Schéma de câblage](FR-Prototype-Wiring)
 - [Firmware](FR-Software)
 
-### Assemblage
-- [Assemblage général](FR-Assembly)
-
 ### Diagnostic
 - [Diagnostic général](FR-Diagnostics)
 - [Aucun démarrage](FR-Diagnostics-NoPower)
@@ -63,9 +60,6 @@
 - [Used Components](EN-Prototype-BOM)
 - [Wiring](EN-Prototype-Wiring)
 - [Firmware](EN-Software)
-
-### Assembly
-- [General Assembly](EN-Assembly)
 
 ### Diagnostics
 - [General Diagnostics](EN-Diagnostics)
