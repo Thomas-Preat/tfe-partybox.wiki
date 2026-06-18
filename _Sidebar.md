@@ -27,11 +27,6 @@
 - [Bluetooth](FR-Diagnostics-Bluetooth)
 - [LEDs](FR-Diagnostics-LEDs)
 
-### Ressources
-- [Schémas](FR-Schematics)
-- [FAQ](FR-FAQ)
-- [Sécurité](FR-Safety)
-
 ---
 
 ## English
@@ -60,18 +55,6 @@
 - [No Audio](EN-Diagnostics-NoAudio)
 - [Bluetooth](EN-Diagnostics-Bluetooth)
 - [LEDs](EN-Diagnostics-LEDs)
-
-### Repairs
-- [General Repair](EN-Repair)
-- [ESP32](EN-Repair-ESP32)
-- [Amplifier](EN-Repair-Amplifier)
-- [Battery](EN-Repair-Battery)
-- [LEDs](EN-Repair-LEDs)
-
-### Resources
-- [Schematics](EN-Schematics)
-- [FAQ](EN-FAQ)
-- [Safety](EN-Safety)
 
 ---
 
