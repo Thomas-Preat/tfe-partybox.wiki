@@ -1,12 +1,25 @@
-# English Documentation
+# Open Source PartyBox TFE
 
-## Sections
+Welcome to the documentation of the Open Source PartyBox project, a modular, repairable, and fully documented portable speaker.
 
-- [Architecture](EN-Architecture)
-- [Assembly](EN-Assembly)
-- [Diagnostics](EN-Diagnostics)
-- [Repair](EN-Repair)
+This project aims to provide an alternative to closed commercial speakers by focusing on:
 
----
+* repairability
+* modularity
+* the use of standard components
+* transparency of operation
 
-[Version française](FR-Home)
+## Objectives
+
+* Design a modular audio system
+* Allow easy repair of each subsystem
+* Fully document both hardware and software operation
+* Provide an architecture that can be extended and improved over time
+
+## Warning
+
+This project involves electronic components and power supplies.
+
+* Always disconnect power before performing any maintenance
+* Never short-circuit a power source
+* Verify polarity before connecting any component
