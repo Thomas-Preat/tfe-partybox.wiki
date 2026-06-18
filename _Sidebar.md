@@ -27,13 +27,6 @@
 - [Bluetooth](FR-Diagnostics-Bluetooth)
 - [LEDs](FR-Diagnostics-LEDs)
 
-### Réparation
-- [Réparation générale](FR-Repair)
-- [ESP32](FR-Repair-ESP32)
-- [Amplificateur](FR-Repair-Amplifier)
-- [Batterie](FR-Repair-Battery)
-- [LEDs](FR-Repair-LEDs)
-
 ### Ressources
 - [Schémas](FR-Schematics)
 - [FAQ](FR-FAQ)
