@@ -1,6 +1,6 @@
 # Prototype Assembly
 
-<img width="306" height="408" alt="prototype photo" src="https://github.com/user-attachments/assets/850c60e6-4e9b-4733-a523-6a339af4d565" />
+<img alt="prototype photo" src="https://github.com/user-attachments/assets/850c60e6-4e9b-4733-a523-6a339af4d565" />
 
 The diagram above represents the physical assembly of the prototype. Each wire color corresponds to a specific function in the system:
 
